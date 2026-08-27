@@ -1,0 +1,8 @@
+#!name=Apple DNS Override
+#!desc=Force selected Apple domains to use Cloudflare DNS
+
+[Host]
+*.itunes.apple.com = server:1.1.1.1
+*.podcasts.apple.com = server:1.1.1.1
+*.tv.apple.com = server:1.1.1.1
+*.tv.applemusic.com = server:1.1.1.1
